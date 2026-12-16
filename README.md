@@ -10,14 +10,9 @@ with runtime permissions and repository protections.
 
 ## How it works
 
-```mermaid
-flowchart TD
-    accTitle: Where an agent finds its rules
-    accDescr: A startup entry points to the shared policy and registry. The environment ID leads to its policy and profile.
-    A["Startup entry"] --> B["Shared rules + registry<br/>Find your environment ID"]
-    B --> C["Policy<br/>Scope"]
-    B --> D["Profile<br/>Evidence"]
-```
+<p align="center">
+  <img src="assets/governance-en.svg" alt="Where an agent finds its rules — A startup entry points to the shared policy and registry. The environment ID leads to its policy and profile.">
+</p>
 
 The maintainer approves changes. A startup file points to the rules.
 An agent can propose a change in a notice. Neither the file nor the notice

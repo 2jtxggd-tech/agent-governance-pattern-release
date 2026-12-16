@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="330" height="326" viewBox="0 0 330 326" role="img" aria-labelledby="title desc" lang="ja">
+  <title id="title">AIが自分の担当を確認する流れ</title>
+  <desc id="desc">起動時の案内から共通方針と登録表を読み、実行環境のIDを使って担当範囲と検証記録を確認します。</desc>
+  <style>
+    rect { fill: #ececff; stroke: #9370db }
+    text { fill: #333; font: 16px "Trebuchet MS", sans-serif; text-anchor: middle }
+    path { stroke: #333; fill: none }
+    marker path { fill: #333 }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #222; stroke: #aaa }
+      text { fill: #ddd }
+      path { stroke: #ccc }
+      marker path { fill: #ccc }
+    }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M1 1L9 5L1 9Z"/>
+    </marker>
+  </defs>
+  <g marker-end="url(#arrow)">
+    <path d="M165 62V111"/>
+    <path d="M123 190Q78 217 78 239"/>
+    <path d="M207 190Q252 217 252 239"/>
+  </g>
+  <rect x="87" y="8" width="156" height="54"/>
+  <text x="165" y="41">起動時の案内</text>
+  <rect x="69" y="112" width="192" height="78"/>
+  <text x="165" y="145">共通方針と登録表</text>
+  <text x="165" y="169">環境のIDを確認</text>
+  <rect x="15" y="240" width="126" height="78"/>
+  <text x="78" y="273">方針</text>
+  <text x="78" y="297">許可範囲</text>
+  <rect x="181" y="240" width="142" height="78"/>
+  <text x="252" y="273">検証記録</text>
+  <text x="252" y="297">結果と条件</text>
+</svg>
